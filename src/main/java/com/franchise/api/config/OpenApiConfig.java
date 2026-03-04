@@ -13,12 +13,12 @@ public class OpenApiConfig {
     public OpenAPI customOpenAPI() {
         return new OpenAPI()
                 .info(new Info()
-                        .title("Franchise Management API")
+                        .title("Manejo de Franquicias API")
                         .version("1.0.0")
                         .description("API REST reactiva para gestión de franquicias, "
                                 + "sucursales y productos.")
                         .contact(new Contact()
-                                .name("Developer")
-                                .email("dev@franchise.com")));
+                                .name("Sebastián Díaz CONTACTAME:")
+                                .email("sebasdj2006@gmail.com")));
     }
 }

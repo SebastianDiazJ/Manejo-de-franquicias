@@ -15,7 +15,7 @@ import reactor.core.publisher.Mono;
 @RestController
 @RequestMapping("/api/franchises")
 @RequiredArgsConstructor
-@Tag(name = "Franquicias", description = "API para gestión de franquicias, sucursales y productos")
+@Tag(name = "Franquicias", description = "API para gestión de franquicias, sucursales y productos Especialmente Desarrollada para accenture :)")
 public class FranchiseController {
 
     private final FranchiseService franchiseService;
